@@ -3,7 +3,7 @@ title: Life in a Home Depot Retention Pond
 date: 2026-12-14
 ---
 
-I just watch a video on youtube called "Night Snorkel In a Home Depot Retention Pond" and right there, timestamped at 15:54, is the answer to life's purpose, the myth of sisyphus, its the worms wavin and ragin until the drying of the home depot retention pond.
+I just watch a video on youtube called "Night Snorkel In a Home Depot Retention Pond" and right there, timestamped at 15:54, is the answer to life's purpose in it's purposelessness, the myth of sisyphus, and its worms wavin and ragin until the drying of the home depot retention pond.
 
 "These are tube effects worms or sludge worms. Basically, they burrow head first into the bottom of the pond and eat the soil, extracting nutrients and molecules from it before spewing it out the other side. Their tails are extra good at gas exchange, so they wave them about to collect any bit of oxygen they can from the water.
 
