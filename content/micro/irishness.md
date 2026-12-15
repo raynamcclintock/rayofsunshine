@@ -1,6 +1,6 @@
 ---
 title: Permission to be Irish
-date: 2026-09-30
+date: 2026-11-30
 ---
 
 Permission to be Irish from Meditations for the Anxious:
