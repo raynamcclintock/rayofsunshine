@@ -190,7 +190,7 @@ STATIC_GALLERY_ITEM = """          <li class="gallery-card">
 STATIC_GALLERY_BODY = """    <div class="page-layout">
       <div class="content content-wide">
         <h1 class="section-title">{label}</h1>
-        <ul class="gallery">
+        <ul class="gallery burgundy-gallery">
 {items}
         </ul>
       </div>

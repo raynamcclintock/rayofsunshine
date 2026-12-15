@@ -256,3 +256,18 @@ td {
 		background: #211f1a;
 	}
 }
+
+/* Burgundy gallery: preserve original image proportions */
+
+.burgundy-gallery .gallery-card-media {
+    aspect-ratio: auto;
+    height: auto;
+    overflow: visible;
+}
+
+.burgundy-gallery .gallery-card-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
