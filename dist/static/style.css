@@ -708,33 +708,38 @@ td {
 	}
 }
 
-/* Burgundy gallery - natural image proportions */
+
+/* Burgundy gallery */
 
 .burgundy-gallery {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     list-style: none;
     padding: 0;
     margin: 0;
+    width: 100%;
+    box-sizing: border-box;
     align-items: start;
 }
 
 .burgundy-card {
     width: 100%;
     min-width: 0;
+    overflow: hidden;
 }
 
 .burgundy-card img {
     display: block;
-    width: 100%;
-    height: auto;
-    max-width: 100%;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
     object-fit: contain;
 }
 
 @media (max-width: 600px) {
     .burgundy-gallery {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
     }
 }
