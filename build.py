@@ -181,20 +181,19 @@ GALLERY_BODY = """    <div class="page-layout">
 
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".gif", ".webp", ".avif"}
 
-STATIC_GALLERY_ITEM = """          <li class="gallery-card">
-            <span class="gallery-card-media">
-              <img src="{src}" alt="" loading="lazy">
-            </span>
+STATIC_GALLERY_ITEM = """          <li class="burgundy-card">
+            <img src="{src}" alt="" loading="lazy">
           </li>"""
 
+
 STATIC_GALLERY_BODY = """    <div class="page-layout">
-      <div class="content content-wide">
-        <h1 class="section-title">{label}</h1>
-        <ul class="gallery burgundy-gallery">
+     <div class="content content-wide">
+       <h1 class="section-title">{label}</h1>
+       <ul class="burgundy-gallery">
 {items}
-        </ul>
-      </div>
-    </div>
+       </ul>
+     </div>
+   </div>
 """
 
 LANDING_BODY = """    <div class="page-layout">
