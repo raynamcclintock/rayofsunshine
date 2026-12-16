@@ -712,9 +712,9 @@ td {
 /* Burgundy gallery */
 
 .burgundy-gallery {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 20px;
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 15px;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -739,7 +739,7 @@ td {
 
 @media (max-width: 600px) {
     .burgundy-gallery {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
         gap: 12px;
     }
 }
